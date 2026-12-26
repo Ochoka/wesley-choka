@@ -482,3 +482,8 @@ footer a:hover {
     scrollbar-width: thin;
     scrollbar-color: var(--primary-bright-blue) var(--white);
 }
+
+/* Keep the slide-in animations from causing sideways scrolling */
+section {
+    overflow-x: clip;
+}

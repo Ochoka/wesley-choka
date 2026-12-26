@@ -1,9 +1,9 @@
-# Wesley O. Choka - Portfolio
+# Wesley Otieno Choka - Portfolio
 
 Monitoring, Evaluation & Learning Specialist | Data Storyteller | AI & Statistics Enthusiast
 
 ## About
-This is my professional portfolio showcasing my experience in M&E, Data Science, and AI.
+This is my professional portfolio showcasing my experience in M&E, Data Science, AI, and Web Development.
 
 ## Technologies Used
 - HTML5
@@ -13,10 +13,10 @@ This is my professional portfolio showcasing my experience in M&E, Data Science,
 - AOS Animation Library
 
 ## Contact
-- Email: chokaawes@email.com
-- LinkedIn: [Wesley O. Choka](https://www.linkedin.com/in/wesley-ochoka/)
+- Email: wesleychoka.work@gmail.com
+- LinkedIn: [Wesley Otieno Choka](https://www.linkedin.com/in/wesley-ochoka/)
 
 ## Live Site
-[Wesley Choka](https://ochoka.github.io/wesley-choka/)
+[Wesley Otieno Choka](https://ochoka.github.io/wesley-choka/)
 
-© 2026 Wesley O. Choka
+© 2026 Wesley Otieno Choka

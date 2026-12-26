@@ -13,7 +13,7 @@ This is my professional portfolio showcasing my experience in M&E, Data Science,
 - AOS Animation Library
 
 ## Contact
-- Email: wesleychoka.work@gmail.com
+- Email: ochoka2018@gmail.com
 - LinkedIn: [Wesley Otieno Choka](https://www.linkedin.com/in/wesley-ochoka/)
 
 ## Live Site
